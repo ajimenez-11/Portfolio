@@ -109,6 +109,15 @@ export const PROJECTS: {
   github?: string
 }[] = [
   {
+    title: "AbreFotos",
+    subtitle: "Herramientas de fotos sin subir nada",
+    description:
+      "Web gratuita y sin registro para convertir fotos HEIC de iPhone a JPG o PNG y preparar fotos y documentos para trámites. Todo se procesa en el navegador, así que ninguna foto sale del dispositivo. Convierte por lotes con calidad ajustable y control de metadatos (quita la ubicación GPS), descarga en ZIP, y suma herramientas para JFIF, AVIF y WebP, unir fotos, pixelar caras, firma sin fondo, reducir a X KB, foto de carné y copia del DNI con marca de agua.",
+    image: "/projects/abrefotos.webp",
+    tags: ["JavaScript", "HTML / CSS", "heic-to", "Procesamiento en el navegador", "SEO"],
+    link: "https://abrefotos.com",
+  },
+  {
     title: "Vitalis",
     subtitle: "Gestión de cocinas profesionales",
     description:
