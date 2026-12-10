@@ -110,11 +110,11 @@ export const PROJECTS: {
 }[] = [
   {
     title: "AbreFotos",
-    subtitle: "Herramientas de fotos sin subir nada",
+    subtitle: "Convierte y edita fotos gratis sin subirlas a internet",
     description:
-      "Web gratuita y sin registro para convertir fotos HEIC de iPhone a JPG o PNG y preparar fotos y documentos para trámites. Todo se procesa en el navegador, así que ninguna foto sale del dispositivo. Convierte por lotes con calidad ajustable y control de metadatos (quita la ubicación GPS), descarga en ZIP, y suma herramientas para JFIF, AVIF y WebP, unir fotos, pixelar caras, firma sin fondo, reducir a X KB, foto de carné y copia del DNI con marca de agua.",
+      "Web gratuita y sin registro con herramientas para el día a día con fotos y documentos: cambiar el formato de una imagen, reducir su tamaño, unir varias fotos, pixelar caras, hacer una foto de carné o preparar una copia del DNI. Todo funciona dentro del navegador, así que las fotos nunca se suben a ningún servidor.",
     image: "/projects/abrefotos.webp",
-    tags: ["JavaScript", "HTML / CSS", "heic-to", "Procesamiento en el navegador", "SEO"],
+    tags: ["JavaScript", "HTML / CSS", "Conversión de imágenes", "Privacidad", "SEO"],
     link: "https://abrefotos.com",
   },
   {
