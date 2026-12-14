@@ -107,6 +107,7 @@ export const PROJECTS: {
   tags: string[]
   link?: string
   github?: string
+  hidden?: boolean
 }[] = [
   {
     title: "AbreFotos",
@@ -118,7 +119,17 @@ export const PROJECTS: {
     link: "https://abrefotos.com",
   },
   {
+    title: "KeepWatts",
+    subtitle: "Calculadoras de energía de respaldo para el hogar",
+    description:
+      "Web en inglés para hogares de Estados Unidos que quieren prepararse ante un corte de luz. Sus calculadoras gratuitas estiman cuánto tiempo mantendrá una batería portátil la nevera en marcha y qué tamaño de batería hace falta según los aparatos que deben seguir encendidos. Se completa con guías que enseñan los cálculos paso a paso.",
+    image: "/projects/keepwatts.webp",
+    tags: ["Astro", "TypeScript", "HTML / CSS", "Cloudflare", "SEO"],
+    link: "https://keepwatts.com",
+  },
+  {
     title: "Vitalis",
+    hidden: true,
     subtitle: "Gestión de cocinas profesionales",
     description:
       "Aplicación web para cocinas centrales y empresas de catering, desarrollada junto a David Moya como proyecto final de DAW. Digitaliza albaranes de proveedores, controla el stock en tiempo real, descuenta ingredientes automáticamente al producir recetas y ofrece trazabilidad completa por lote con alertas de caducidad. Incluye roles de usuario, panel de control y despliegue con Docker y CI/CD en GitHub Actions.",

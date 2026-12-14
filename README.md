@@ -22,10 +22,15 @@ Apasionado por crear soluciones digitales que optimizan procesos y mejoran la ex
 
 ## 📂 Proyectos Destacados
 
-### **Vitalis — Gestión de cocinas profesionales**
-**Tecnologías:** `Laravel` | `PHP` | `JavaScript` | `MySQL` | `Docker`
+### **AbreFotos — Convierte y edita fotos gratis**
+**Tecnologías:** `JavaScript` | `HTML / CSS` | `SEO`
 
-Aplicación web para cocinas centrales y catering: albaranes, stock en tiempo real, recetas con consumo automático de ingredientes y trazabilidad por lote con alertas de caducidad.
+Web gratuita y sin registro con herramientas para fotos y documentos. Todo funciona dentro del navegador, así que las fotos nunca se suben a ningún servidor. [abrefotos.com](https://abrefotos.com)
+
+### **KeepWatts — Calculadoras de energía de respaldo**
+**Tecnologías:** `Astro` | `TypeScript` | `Cloudflare` | `SEO`
+
+Web en inglés para hogares de Estados Unidos: calcula cuánto dura una batería portátil y qué tamaño hace falta ante un corte de luz. [keepwatts.com](https://keepwatts.com)
 
 ---
 
